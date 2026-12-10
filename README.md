@@ -133,14 +133,27 @@ Hello there! I'm **Deb Prasad Gabur**, a **BCA (Honours with Research)** student
 <br/>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prasadgaburdeb-prog&show_icons=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&ring_color=FFFFFF&border_color=30363D&hide_border=false" alt="Deb's GitHub Stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=prasadgaburdeb-prog&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="Deb's GitHub Streak" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=prasadgaburdeb-prog&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&ring_color=FFFFFF&border_color=30363D&border_radius=6&hide_border=false" alt="Deb's GitHub Stats" />
+  <img height="168" src="https://streak-stats.demolab.com?user=prasadgaburdeb-prog&background=000000&border=30363D&border_radius=6&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="Deb's GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=prasadgaburdeb-prog&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&border_color=30363D&hide_border=false&custom_title=Deb%27s%20Contribution%20Graph" alt="Deb's Contribution Graph" />
+  <img height="205" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadgaburdeb-prog&layout=donut&langs_count=6&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&border_radius=6&hide_border=false" alt="Most Used Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=prasadgaburdeb-prog&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&border_color=30363D&radius=6&hide_border=false&custom_title=Deb%27s%20Contribution%20Graph" alt="Deb's Contribution Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <p><sub>YEARLY CONTRIBUTION HEATMAP</sub></p>
+  <img width="92%" src="https://ghchart.rshah.org/d0d0d0/prasadgaburdeb-prog" alt="Deb's Yearly Contribution Heatmap" />
 </div>
 
 <br/>
