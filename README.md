@@ -140,14 +140,14 @@ Hello there! I'm **Deb Prasad Gabur**, a **BCA (Honours with Research)** student
 <br/>
 
 <div align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prasadgaburdeb-prog&theme=transparent" alt="Deb's Contribution Graph" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prasadgaburdeb-prog&theme=minimal&bg_color=000000&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=30363d" alt="Deb's Contribution Graph" />
 </div>
 
 <br/>
 
 <div align="center">
   <img height="195" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=prasadgaburdeb-prog&layout=donut&langs_count=6&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&border_radius=6&hide_border=false" alt="Most Used Languages" />
-  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=prasadgaburdeb-prog&theme=transparent&utcOffset=5.5" alt="Commits per Hour" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=prasadgaburdeb-prog&theme=minimal&utcOffset=5.5&bg_color=000000&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=30363d" alt="Commits per Hour" />
 </div>
 
 <br/>
