@@ -1,95 +1,150 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:071329,25:123B72,55:0066CC,80:E10600,100:F5C518&height=210&section=header&text=DEB%20PRASAD%20GABUR&fontSize=39&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20AI%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=62&descSize=14" width="100%"/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=F5C518&center=true&vCenter=true&width=700&lines=DATA+DRIVES+DECISIONS.;CODE+BUILDS+POSSIBILITIES.;INTELLIGENCE+CREATES+PERFORMANCE.;WELCOME+TO+MY+ENGINEERING+PADDOCK."/>
-  <br/>
-  <img src="https://img.shields.io/badge/FOCUS-DATA%20%26%20AI-0066CC?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/INTEREST-MOTORSPORT-E10600?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-F5C518?style=for-the-badge"/>
-  <br/>
-  Precision in code. Intelligence in data. Performance in execution.
-</div>---
+  <img src="./assets/banner.svg" alt="Welcome to Deb's GitHub" width="100%" />
+</div>
 
-<h2 align="center">🏁 THE DRIVER PROFILE</h2><div align="center">Hello, I'm Deb Prasad Gabur 👋
+<br/>
 
-BCA (Honours with Research) | Inspiria Knowledge Campus
+<div align="center">
+  <a href="https://github.com/prasadgaburdeb-prog">
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://img.shields.io/badge/DATA_%26_AI-000000?style=for-the-badge&logo=databricks&logoColor=white" alt="Data & AI" />
+  <img src="https://img.shields.io/badge/MOTORSPORT-000000?style=for-the-badge&logo=f1&logoColor=white" alt="Motorsport" />
+  <img src="https://img.shields.io/badge/ALWAYS_LEARNING-000000?style=for-the-badge&logo=gitbook&logoColor=white" alt="Always Learning" />
+</div>
 
-</div>I'm an aspiring Data Analyst and Machine Learning enthusiast who enjoys exploring data, developing software and building intelligent applications.
-
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 💻 Developing practical software projects.
-- 🏎️ Passionate about Formula 1 analytics, telemetry and race strategy.
-- 🚀 Focused on continuous learning and real-world experience.
+<br/>
 
 ---
 
-<h2 align="center">⚙️ TECHNICAL GARAGE</h2><div align="center">🐍 Programming & Development
+<h3 align="center"><em>◈ About me</em></h3>
 
-<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode&theme=dark"/>📊 Data & Analytics
+<br/>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>🧠 Areas of Exploration
+<img align="right" width="235" src="./assets/project-exe.jpg" alt="PROJECT.EXE" />
 
-<img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-00A6ED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-E10600?style=for-the-badge"/></div>---
+Hello there! I'm **Deb Prasad Gabur**, a **BCA (Honours with Research)** student at **Inspiria Knowledge Campus**. I'm an aspiring Data Analyst and Machine Learning enthusiast who enjoys exploring data, developing practical software, and building intelligent applications.
 
-<h2 align="center">🚀 PROJECT PIT LANE</h2><table>
-<tr>
-<td width="50%" valign="top"><h3>📊 ClassPulse AI</h3>Student-focused AI and analytics project.
+<div align="center">
+  <br/>
+  <em>Studying BCA (Honours with Research) at Inspiria Knowledge Campus</em><br/>
+  <em>Interested in Data Analytics, Business Intelligence &amp; AI/ML</em><br/>
+  <em>Passionate about Formula 1 analytics, telemetry &amp; race strategy</em><br/>
+  <em>Precision in code. Intelligence in data. Performance in execution.</em>
+</div>
 
-<a href="https://github.com/prasadgaburdeb-prog/ClassPulse-Ai">Explore Project ↗</a>
-
-</td>
-<td width="50%" valign="top"><h3>🏎️ F1 Horizon AI</h3>Motorsport analytics concept exploring race strategy, tyre degradation, performance and predictions.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>🧠 Wellness App</h3>Student wellness application. Contributed to frontend development and data analysis.
-
-</td>
-<td width="50%" valign="top"><h3>🏥 MedZrya</h3>Healthcare OPD experience application. Contributed to frontend development.
-
-</td>
-</tr>
-</table>---
-
-<h2 align="center">🏎️ F1 HORIZON AI — RACE INTELLIGENCE</h2><div align="center"><img src="https://img.shields.io/badge/RACE%20DATA-ANALYTICS-123B72?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STRATEGY-SIMULATION-E10600?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PERFORMANCE-PREDICTION-F5C518?style=for-the-badge"/></div>An exploration of how data science and machine learning can support motorsport decision-making.
-
-Analysis Area| Focus
-🏁 Race Analytics| Historical race performance
-👨‍✈️ Driver Analytics| Driver comparisons
-🛞 Tyre Intelligence| Compound and degradation analysis
-⛽ Pit Strategy| Pit-stop timing
-🌦️ Race Conditions| Weather impact
-📈 Prediction| Lap-time and strategy modelling
+<br clear="right"/>
 
 ---
 
-<h2 align="center">📡 GITHUB TELEMETRY</h2><div align="center"><img height="175" src="https://github-readme-stats.vercel.app/api?username=prasadgaburdeb-prog&show_icons=true&hide_border=true&bg_color=071329&title_color=F5C518&icon_color=E10600&text_color=FFFFFF&ring_color=00A6ED"/><img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=prasadgaburdeb-prog&hide_border=true&background=071329&ring=E10600&fire=F5C518&currStreakNum=F5C518&sideNums=E10600&currStreakLabel=00A6ED&sideLabels=FFFFFF&dates=9AAAC2"/><br/><img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadgaburdeb-prog&layout=compact&hide_border=true&bg_color=071329&title_color=F5C518&text_color=FFFFFF"/></div>---
+<h3 align="center"><em>⌘ Technologies</em></h3>
 
-<h2 align="center">🔧 CURRENT DEVELOPMENT</h2><div align="center">Technology| Development Focus
-🐍 Python| Programming fundamentals
-🗄️ SQL| Advanced querying
-🐼 Pandas| Data manipulation
-🤖 ML| Machine Learning fundamentals
-📊 Analytics| Statistics and visualization
-💻 Development| Practical software projects
+<br/>
 
-</div>---
+<div align="center">
+  <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/MYSQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PANDAS-000000?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <br/>
+  <img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_CODE-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/MACHINE_LEARNING-000000?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/DATA_ANALYTICS-000000?style=for-the-badge&logo=plotly&logoColor=white" alt="Data Analytics" />
+  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence" />
+</div>
 
-<h2 align="center">🌐 ESTABLISH CONNECTION</h2><div align="center"><a href="https://github.com/prasadgaburdeb-prog">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a><br/><br/>
+<br/>
 
-🏆 ENGINEER YOUR IDEAS. ANALYZE YOUR DATA. BUILD YOUR FUTURE.
+---
 
-"CODE" 🔵   "ANALYZE" 🔴   "INNOVATE" 🟡
+<h3 align="center"><em>▣ Projects</em></h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071329,35:123B72,70:E10600,100:F5C518&height=120&section=footer" width="100%"/></div>
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>ClassPulse AI</h4>
+      <p>Student-focused AI and analytics project.</p>
+      <a href="https://github.com/prasadgaburdeb-prog/ClassPulse-Ai">Explore Project ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>F1 Horizon AI</h4>
+      <p>Motorsport analytics concept exploring race strategy, tyre degradation, performance, and predictions.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Wellness App</h4>
+      <p>Student wellness application. Contributed to frontend development and data analysis.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>MedZrya</h4>
+      <p>Healthcare OPD experience application. Contributed to frontend development.</p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><em>F1 Horizon AI — Race Intelligence &amp; Current Development Focus</em></summary>
+
+<br/>
+
+**F1 Horizon AI — Race Intelligence**
+
+| Analysis Area | Focus |
+| :--- | :--- |
+| Race Analytics | Historical race performance |
+| Driver Analytics | Driver comparisons |
+| Tyre Intelligence | Compound and degradation analysis |
+| Pit Strategy | Pit-stop timing |
+| Race Conditions | Weather impact |
+| Prediction | Lap-time and strategy modelling |
+
+**Current Development**
+
+| Technology | Development Focus |
+| :--- | :--- |
+| Python | Programming fundamentals |
+| SQL | Advanced querying |
+| Pandas | Data manipulation |
+| Machine Learning | Machine Learning fundamentals |
+| Analytics | Statistics and visualization |
+| Development | Practical software projects |
+
+</details>
+
+<br/>
+
+---
+
+<h3 align="center"><em>◩ Statistics</em></h3>
+
+<br/>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prasadgaburdeb-prog&show_icons=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&ring_color=FFFFFF&border_color=30363D&hide_border=false" alt="Deb's GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=prasadgaburdeb-prog&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="Deb's GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=prasadgaburdeb-prog&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&border_color=30363D&hide_border=false&custom_title=Deb%27s%20Contribution%20Graph" alt="Deb's Contribution Graph" />
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+  <p><sub>ENGINEER YOUR IDEAS &nbsp;·&nbsp; ANALYZE YOUR DATA &nbsp;·&nbsp; BUILD YOUR FUTURE</sub></p>
+  <img src="./assets/spotify-code.jpg" alt="Spotify Code" width="280" />
+</div>
