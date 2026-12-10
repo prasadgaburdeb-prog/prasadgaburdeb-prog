@@ -71,13 +71,26 @@ Hello there! I'm **Deb Prasad Gabur**, a **BCA (Honours with Research)** student
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>DataInsight AI</h4>
+      <p>LLM-powered AI agent built for analytical workflows using Python, data libraries, and the Gemini AI API.</p>
+      <a href="https://github.com/prasadgaburdeb-prog/DataInsight_Ai">Explore Project ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>F1 Horizon AI</h4>
+      <p>Motorsport analytics software for F1 teams exploring race strategy, tyre degradation, performance, and predictions.</p>
+      <a href="https://github.com/prasadgaburdeb-prog/F1-horizon">Explore Project ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>ClassPulse AI</h4>
       <p>Student-focused AI and analytics project.</p>
       <a href="https://github.com/prasadgaburdeb-prog/ClassPulse-Ai">Explore Project ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h4>F1 Horizon AI</h4>
-      <p>Motorsport analytics concept exploring race strategy, tyre degradation, performance, and predictions.</p>
+      <h4>SQL Data Analysis</h4>
+      <p>SQL-based data analysis project focused on structured querying, data exploration, and analytical insights.</p>
+      <a href="https://github.com/prasadgaburdeb-prog/sql_data_analysis">Explore Project ↗</a>
     </td>
   </tr>
   <tr>
