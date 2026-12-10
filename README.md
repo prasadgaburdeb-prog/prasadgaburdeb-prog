@@ -93,16 +93,6 @@ Hello there! I'm **Deb Prasad Gabur**, a **BCA (Honours with Research)** student
       <a href="https://github.com/prasadgaburdeb-prog/sql_data_analysis">Explore Project ↗</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Wellness App</h4>
-      <p>Student wellness application. Contributed to frontend development and data analysis.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>MedZrya</h4>
-      <p>Healthcare OPD experience application. Contributed to frontend development.</p>
-    </td>
-  </tr>
 </table>
 
 <details>
