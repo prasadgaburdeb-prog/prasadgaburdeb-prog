@@ -152,6 +152,12 @@ Hello there! I'm **Deb Prasad Gabur**, a **BCA (Honours with Research)** student
 
 <br/>
 
+<div align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/prasadgaburdeb-prog/prasadgaburdeb-prog/output/github-snake-dark.svg" alt="Monochrome Contribution Snake" />
+</div>
+
+<br/>
+
 ---
 
 <div align="center">
